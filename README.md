@@ -11,6 +11,9 @@
 
 数据流一句话：**抓取 → 去重 → 提炼 → 入库 → 网页展示与筛选**。
 
+**线上演示地址（Streamlit Community Cloud）**：https://institutional-econ-tracker-gyfvbbhddgrxzpfreoe2yp.streamlit.app/
+（代码仓库：https://github.com/Dream-Ta/institutional-econ-tracker）
+
 ## 二、文件说明
 
 | 文件 | 职责 |
